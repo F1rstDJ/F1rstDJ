@@ -1,16 +1,22 @@
-<h1 align="center">Привет, я Andrew 👋</h1>
+<h1 align="center">Hi, I'm Andrew 👋</h1>
 
 <p align="center">
-Backend-разработчик · C# / ASP.NET Core · Python / FastAPI
+Backend Developer · C# / ASP.NET Core · Python / FastAPI
 </p>
 
 <p align="center">
-Второй курс СГТУ, Институт ИнПИТ
+Exploring AI-powered microservices: task pipelines, background workers, LLM integration
+</p>
+
+<p align="center">
+2nd year student, Yuri Gagarin State
+Technical University
+of Saratov, Russia
 </p>
 
 ---
 
-### 🔧 Стек
+### 🔧 Tech Stack
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
@@ -20,20 +26,6 @@ Backend-разработчик · C# / ASP.NET Core · Python / FastAPI
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-### 📌 Сейчас изучаю
-- ASP.NET Core + PostgreSQL + Entity Framework Core — путь к портфолио-проекту (Todo API → Blog API с JWT)
-- AI-микросервисы: FastAPI, Docker, воркеры на APScheduler
+### 📫 Contact
 
-### 🚀 Проекты
-
-| Проект | Описание | Стек |
-|---|---|---|
-| [project_profsoft_ML](https://github.com/F1rstDJ/project_profsoft_ML) | AI-микросервис: приём и хранение задач через REST API | FastAPI · PostgreSQL · Docker |
-
-### 📊 Статистика
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=F1rstDJ&show_icons=true&theme=default)
-
-### 📫 Связь
-
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/твой_юзернейм)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/@hezisor)
